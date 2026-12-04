@@ -99,7 +99,7 @@ int main(int argc, char* argv[]) {
     std::unordered_map<std::string, fs::path> hash_to_original;
     size_t linked_count = 0;
 
-    for (const auto& file_path : files) {
+    for (const auto& file_path : files) {  
         try {
             std::string hash = compute_sha256(file_path);
 
