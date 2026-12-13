@@ -8,10 +8,10 @@
 
 #define PROC_NAME "tsulab"
 #define SESSION_START_TS 1799600400LL
-
+// 11.01.2027 00:00:00 UTC+7
 MODULE_LICENSE("GPL");
-MODULE_AUTHOR("TSU Student");
-MODULE_DESCRIPTION("TSU Linux kernel module with /proc/tsulab");
+MODULE_AUTHOR("Pronin Vladislav");
+MODULE_DESCRIPTION("Shows time left until exam session via /proc/tsulab");
 MODULE_VERSION("1.0");
 
 static struct proc_dir_entry *proc_entry;
