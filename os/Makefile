@@ -1,4 +1,4 @@
-obj-m += tsuLab.o
+obj-m += tsuwq.o
 
 KDIR ?= /lib/modules/$(shell uname -r)/build
 
